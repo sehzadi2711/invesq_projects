@@ -1,0 +1,14 @@
+<svg width="200" height="60" viewBox="0 0 200 60" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="200" height="60" rx="8" fill="#F3F4F6"/>
+  <rect x="18" y="18" width="24" height="24" rx="4" fill="url(#luxe-gradient)"/>
+  <text x="50" y="38" font-family="Arial, sans-serif" font-size="20" font-weight="bold" fill="#1F2937">
+    LuxeAura
+  </text>
+  <defs>
+    <linearGradient id="luxe-gradient" x1="18" y1="18" x2="42" y2="42" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#8B5CF6"/>
+      <stop offset="1" stop-color="#EC4899"/>
+    </linearGradient>
+  </defs>
+  <path d="M24 30L30 24L36 30L30 36L24 30Z" fill="white" opacity="0.8"/>
+</svg>
